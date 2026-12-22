@@ -7,11 +7,12 @@ void setup() {
 
 //🟢Draw Procedure - Runs on Repeat
 void draw(){
-  fill(255,255,255);
+  fill(255,255,255,0);
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
-  
+  ellipse(197,170,300,225);//head 
+  ellipse(193,70,160,30)
 
   
 
